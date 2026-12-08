@@ -1,0 +1,686 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff9ed">
+<title>Busy Bees at Cranbourne | Early Learning & Childcare</title>
+<meta name="description" content="Discover a welcoming early learning and childcare environment at Busy Bees at Cranbourne, Victoria. Enquire about the centre and learn more.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --navy:#263e36;
+ --green:#477653;
+ --green-light:#e8f0e5;
+ --yellow:#f5c653;
+ --orange:#e99b47;
+ --cream:#fff9ed;
+ --cream2:#f4efe2;
+ --ink:#2c3831;
+ --muted:#737c72;
+ --white:#fff;
+}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}
+a{text-decoration:none;color:inherit}
+img{display:block;width:100%;object-fit:cover}
+.container{width:90%;max-width:1200px;margin:auto}
+h1,h2,h3,h4{font-family:'Nunito',sans-serif}
+.eyebrow{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:800;color:#b77d29}
+.section-title{font-size:clamp(34px,4vw,50px);line-height:1.13;font-weight:900;color:var(--navy);margin:12px 0 18px}
+.section-copy{font-size:15px;color:var(--muted);max-width:700px}
+.section-heading{margin-bottom:42px}
+.section-heading.center{text-align:center}
+.section-heading.center .section-copy{margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 23px;border-radius:40px;font-size:13px;font-weight:800;transition:.25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-green{background:var(--green);color:white}
+.btn-yellow{background:var(--yellow);color:var(--navy)}
+.btn-white{background:white;color:var(--green)}
+.btn-outline{border:1px solid white;color:white}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:1000;background:rgba(255,249,237,.97);backdrop-filter:blur(12px);border-bottom:1px solid #eee6d5}
+.nav-inner{height:82px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:'Nunito',sans-serif;font-weight:900;font-size:26px;line-height:1;color:var(--green)}
+.logo span{color:#e5a53d}
+.logo small{display:block;font-family:'DM Sans',sans-serif;font-size:9px;letter-spacing:3px;font-weight:700;color:#8d937e;margin-top:5px}
+.nav-links{display:flex;align-items:center;gap:25px}
+.nav-links a{font-size:12px;font-weight:800;color:#4c5c4e}
+.nav-links a:hover{color:#d18d32}
+.nav-links .nav-cta{background:var(--green);color:white;padding:12px 19px;border-radius:30px}
+.menu-toggle{display:none;border:0;background:none;font-size:25px;color:var(--green);cursor:pointer}
+
+/* HERO */
+.hero{min-height:690px;display:flex;align-items:center;position:relative;overflow:hidden;background:#344b3a;color:white}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,57,41,.88),rgba(30,57,41,.58) 52%,rgba(30,57,41,.08)),url('https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=2000&q=90') center/cover}
+.hero-content{position:relative;z-index:2;max-width:740px;padding:100px 0}
+.hero .eyebrow{color:#f6d47e}
+.hero h1{font-size:clamp(48px,7vw,78px);font-weight:900;line-height:1.04;margin:20px 0}
+.hero p{font-size:17px;color:#f0f2e9;max-width:590px;margin-bottom:30px}
+.hero-buttons{display:flex;gap:13px;flex-wrap:wrap}
+.hero-note{display:flex;align-items:center;gap:13px;margin-top:55px;color:#e4e9dc;font-size:11px;letter-spacing:1.5px}
+.hero-note:before{content:"";width:40px;height:2px;background:var(--yellow)}
+
+/* STRIP */
+.highlight-strip{background:var(--yellow);padding:23px 0}
+.highlight-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.highlight-inner strong{font-family:'Nunito',sans-serif;font-size:20px;color:var(--navy);font-weight:900}
+.highlight-inner span{font-size:11px;letter-spacing:1px;font-weight:800;color:#5b583e}
+
+/* SECTIONS */
+section{padding:95px 0}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.about-visual{position:relative;padding:0 38px 35px 0}
+.about-main{height:520px;border-radius:22px;object-position:center}
+.about-small{position:absolute;right:0;bottom:0;width:205px;height:205px;border:9px solid var(--cream);border-radius:18px}
+.about-label{position:absolute;left:-15px;bottom:65px;background:var(--yellow);color:var(--navy);padding:13px 20px;border-radius:12px;font-weight:900;font-size:13px}
+.about-text p{color:var(--muted);font-size:15px;margin:15px 0}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:25px 0}
+.about-point{background:#eef1e7;padding:13px 15px;border-radius:10px;font-size:13px;font-weight:800;color:var(--green)}
+.about-point span{color:#d99c38;margin-right:7px}
+
+/* VALUES */
+.values{background:var(--green-light)}
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.value-card{background:white;border-radius:18px;padding:32px 26px;transition:.25s}
+.value-card:hover{transform:translateY(-5px);box-shadow:0 14px 30px #263e3610}
+.value-icon{width:55px;height:55px;border-radius:16px;background:#fff1cb;display:grid;place-items:center;font-size:26px;margin-bottom:18px}
+.value-card h3{font-size:23px;color:var(--navy);margin-bottom:9px;font-weight:900}
+.value-card p{font-size:14px;color:var(--muted)}
+
+/* LEARNING */
+.learning-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.learning-card{overflow:hidden;border-radius:17px;background:#f1eee3}
+.learning-image{overflow:hidden}
+.learning-card img{height:245px;transition:.5s}
+.learning-card:hover img{transform:scale(1.04)}
+.learning-content{padding:24px}
+.learning-content .number{font-size:11px;font-weight:900;letter-spacing:2px;color:#bd8534}
+.learning-content h3{font-size:23px;color:var(--navy);margin:7px 0;font-weight:900}
+.learning-content p{font-size:14px;color:var(--muted)}
+
+/* FEATURE */
+.feature{padding:0;background:var(--navy);color:white}
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;min-height:550px}
+.feature-photo{background:url('https://images.unsplash.com/photo-1472162314594-eca3c3d90c7b?auto=format&fit=crop&w=1200&q=85') center/cover;min-height:520px}
+.feature-content{padding:75px 12%;display:flex;flex-direction:column;justify-content:center}
+.feature-content .eyebrow{color:var(--yellow)}
+.feature-content h2{font-size:clamp(34px,4vw,48px);line-height:1.15;margin:14px 0;font-weight:900}
+.feature-content p{color:#dce6dc;font-size:14px;margin:12px 0}
+.feature-list{display:grid;gap:12px;margin:20px 0 27px}
+.feature-list span{font-size:13px;color:#edf1e8}
+.feature-list span:before{content:"✦";color:var(--yellow);margin-right:10px}
+
+/* GROWING */
+.growing-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.growing-card{padding:25px 20px;border:1px solid #e9e2d3;border-radius:15px;background:#fffdf7}
+.growing-card h3{font-size:19px;color:var(--green);margin-bottom:8px}
+.growing-card p{font-size:13px;color:var(--muted)}
+
+/* ENVIRONMENT */
+.environment{background:#f3efe3}
+.environment-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.environment-photo{height:490px;border-radius:18px;object-fit:cover}
+.environment-text p{font-size:15px;color:var(--muted);margin:15px 0}
+.environment-list{display:grid;gap:12px;margin:25px 0}
+.environment-list div{font-size:14px;color:var(--green);font-weight:700}
+.environment-list span{color:#d99c38;margin-right:10px}
+
+/* GALLERY */
+.gallery-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:220px 220px;gap:13px}
+.gallery-grid img{height:100%;border-radius:14px}
+.gallery-grid img:first-child{grid-row:span 2}
+
+/* QUOTE */
+.quote{background:linear-gradient(#263e36c9,#263e36c9),url('https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?auto=format&fit=crop&w=1800&q=85') center/cover;color:white;text-align:center;padding:100px 0}
+.quote blockquote{max-width:850px;margin:auto;font-size:clamp(30px,4.5vw,49px);line-height:1.25;font-weight:900}
+.quote p{margin-top:20px;color:#f4d989;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+
+/* PARENTS */
+.parents-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.parents-photo{height:430px;border-radius:18px;object-fit:cover}
+.parents-text p{color:var(--muted);font-size:15px;margin:15px 0}
+.parents-list{display:grid;gap:13px;margin:22px 0}
+.parents-list div{font-size:14px;font-weight:700;color:var(--green)}
+.parents-list span{color:#d99c38;margin-right:10px}
+
+/* FAQ */
+.faq{background:#eaf0e6}
+.faq-list{max-width:850px;margin:auto}
+.faq-item{border-bottom:1px solid #d6dfd2;padding:20px 0}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;color:var(--navy);font-weight:900;font-size:17px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:after{content:"+";color:#c18b36;font-size:22px}
+.faq-item[open] summary:after{content:"−"}
+.faq-item p{color:var(--muted);font-size:14px;padding-top:13px}
+
+/* CONTACT */
+.contact{background:#f3efe3}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px}
+.contact-card{background:white;border-radius:18px;padding:35px}
+.contact-card h3{font-size:27px;color:var(--navy);margin-bottom:20px}
+.contact-item{padding:14px 0;border-bottom:1px solid #eee9dc;font-size:14px;color:var(--muted)}
+.contact-item strong{display:block;color:var(--green);font-size:11px;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px}
+.map{width:100%;height:430px;border:0;border-radius:18px}
+.contact-note{font-size:12px;color:#899084;margin-top:18px}
+
+/* TECHNIZEN PROMO */
+.tech-promo{background:#fff4e8;padding:80px 0}
+.tech-box{max-width:1020px;margin:auto;background:white;border:1px solid #ead5bb;border-radius:25px;padding:52px;text-align:center;box-shadow:0 15px 45px #74502b0c}
+.tech-small{font-size:11px;letter-spacing:3px;color:#bd7940;font-weight:900}
+.tech-box h2{font-size:clamp(32px,4vw,46px);color:var(--navy);line-height:1.2;margin:14px 0}
+.tech-box h3{color:#b97943;font-size:19px;margin-bottom:15px}
+.tech-box p{max-width:750px;margin:auto;color:var(--muted);font-size:14px}
+.price{font-size:32px;font-weight:900;color:var(--green);margin-top:25px}
+.renewal{color:#b97943;font-size:14px;font-weight:800}
+.benefit-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:25px 0}
+.benefit-tags span{background:#edf0e8;color:#476149;padding:8px 13px;border-radius:30px;font-size:12px;font-weight:700}
+.tech-buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+.tech-btn{background:var(--green);color:white;padding:13px 19px;border-radius:30px;font-size:12px;font-weight:900}
+.tech-btn.orange{background:#df8d48}
+.tech-btn.outline{background:white;color:var(--green);border:1px solid var(--green)}
+
+/* FOOTER */
+footer{background:#26392d;color:#dce4dc;padding:55px 0 22px}
+.footer-grid{display:grid;grid-template-columns:1.3fr .7fr 1fr;gap:40px;margin-bottom:38px}
+footer h3{font-size:22px;color:white;margin-bottom:14px}
+footer p,footer a{font-size:13px;color:#bdcabe}
+.footer-links a{display:block;margin:7px 0}
+.footer-bottom{border-top:1px solid #506052;padding-top:24px;text-align:center;color:#b5c1b5;font-size:12px}
+.footer-bottom a{color:#e9b17b}
+
+/* POPUP */
+.popup{position:fixed;inset:0;z-index:9999;background:#101b13bd;display:flex;align-items:center;justify-content:center;padding:20px}
+.popup-box{max-width:490px;width:100%;background:white;border-radius:22px;padding:38px;text-align:center}
+.popup-logo{font-size:25px;font-weight:900;color:var(--green);margin-bottom:16px}
+.popup-box h2{font-size:27px;color:var(--navy)}
+.popup-box p{color:var(--muted);font-size:13px;margin:13px 0}
+.popup-box strong{color:var(--green)}
+.popup-btn{display:inline-block;background:var(--green);color:white;padding:12px 24px;border-radius:30px;font-size:13px;font-weight:800;margin-top:10px}
+.close-btn{display:block;margin:16px auto 0;border:0;background:none;color:#68746b;font-weight:800;cursor:pointer}
+
+/* WHATSAPP */
+.whatsapp{position:fixed;right:22px;bottom:22px;width:57px;height:57px;border-radius:50%;background:#25D366;color:white;display:grid;place-items:center;font-size:25px;z-index:5000;box-shadow:0 8px 25px #0003}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+ .about-grid,.environment-grid,.parents-grid{gap:35px}
+ .growing-grid{grid-template-columns:1fr 1fr}
+ .feature-content{padding:55px 8%}
+}
+@media(max-width:700px){
+ .menu-toggle{display:block}
+ .nav-links{display:none;position:absolute;top:82px;left:0;right:0;background:var(--cream);padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid #e5e0d4}
+ .nav-links.show{display:flex}
+ .about-grid,.environment-grid,.parents-grid,.contact-grid{grid-template-columns:1fr}
+ .values-grid,.learning-grid{grid-template-columns:1fr 1fr}
+ .feature-grid{grid-template-columns:1fr}
+ .feature-photo{min-height:350px}
+ .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:190px 190px 190px}
+ .gallery-grid img:first-child{grid-row:auto}
+ .gallery-grid img:last-child{display:none}
+ .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){
+ section{padding:68px 0}
+ .hero{min-height:620px}
+ .hero h1{font-size:48px}
+ .hero-content{padding:80px 0}
+ .highlight-inner{justify-content:center;text-align:center}
+ .about-main{height:400px}
+ .about-small{width:145px;height:145px}
+ .about-points{grid-template-columns:1fr}
+ .values-grid,.learning-grid,.growing-grid{grid-template-columns:1fr}
+ .gallery-grid{grid-template-rows:160px 160px 160px}
+ .tech-box{padding:35px 20px}
+ .tech-box h2{font-size:31px}
+ .footer-grid{grid-template-columns:1fr}
+ .contact-card{padding:27px}
+ .map{height:350px}
+ .popup-box{padding:28px 22px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- SAMPLE WEBSITE POPUP -->
+<div class="popup" id="techPopup">
+ <div class="popup-box">
+  <div class="popup-logo">Technizen Solutions</div>
+  <h2>Sample Website Concept</h2>
+  <p>This website is a sample concept developed by <strong>Technizen Solutions</strong>.</p>
+  <p>All rights reserved to Technizen Solutions. Want a professional website for your business?</p>
+  <p>Visit <strong>technizen.com.au</strong> or contact us on <strong>+61 3 4236 1236</strong>.</p>
+  <a href="https://technizen.com.au/promo" target="_blank" class="popup-btn">Explore Website Packages</a>
+  <button class="close-btn" onclick="closePopup()">Continue to Website</button>
+ </div>
+</div>
+
+<!-- NAVIGATION -->
+<nav>
+ <div class="container nav-inner">
+  <a href="#" class="logo">Busy<span>Bees</span><small>AT CRANBOURNE</small></a>
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Open navigation">☰</button>
+  <div class="nav-links" id="navLinks">
+   <a href="#about">About</a>
+   <a href="#learning">Learning</a>
+   <a href="#environment">Our Environment</a>
+   <a href="#parents">For Families</a>
+   <a href="#contact" class="nav-cta">Enquire Now</a>
+  </div>
+ </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+ <div class="hero-bg"></div>
+ <div class="container">
+  <div class="hero-content">
+   <span class="eyebrow">GROW · LEARN · PLAY · DISCOVER</span>
+   <h1>Little beginnings.<br>Big possibilities.</h1>
+   <p>A welcoming early learning environment where children can explore, discover, build confidence and enjoy the journey of growing up.</p>
+   <div class="hero-buttons">
+    <a href="#about" class="btn btn-yellow">Discover Our Centre ↗</a>
+    <a href="#contact" class="btn btn-outline">Contact the Centre</a>
+   </div>
+   <div class="hero-note">BUSY BEES AT CRANBOURNE · VICTORIA</div>
+  </div>
+ </div>
+</header>
+
+<!-- HIGHLIGHT STRIP -->
+<div class="highlight-strip">
+ <div class="container highlight-inner">
+  <strong>A place where little minds can grow.</strong>
+  <span>EARLY LEARNING · DISCOVERY · PLAY · DEVELOPMENT</span>
+ </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+ <div class="container about-grid">
+  <div class="about-visual">
+   <img class="about-main" src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=1100&q=85" alt="Children enjoying an outdoor learning environment">
+   <img class="about-small" src="https://images.unsplash.com/photo-1472162314594-eca3c3d90c7b?auto=format&fit=crop&w=600&q=85" alt="Childhood learning and play">
+   <div class="about-label">Every little step matters.</div>
+  </div>
+  <div class="about-text">
+   <span class="eyebrow">WELCOME TO BUSY BEES AT CRANBOURNE</span>
+   <h2 class="section-title">A happy place to learn, explore and grow.</h2>
+   <p>Early childhood is full of wonderful firsts. The first friendships, new discoveries, creative ideas and exciting steps towards independence.</p>
+   <p>Busy Bees at Cranbourne is an early learning and childcare centre located within Cranbourne Home shopping complex on Thompsons Road.</p>
+   <p>This sample website introduces the centre through the experiences that matter in early learning: curiosity, play, relationships, creativity and the joy of discovering something new.</p>
+   <div class="about-points">
+    <div class="about-point"><span>✦</span> Learning Through Play</div>
+    <div class="about-point"><span>✦</span> Curiosity & Discovery</div>
+    <div class="about-point"><span>✦</span> Creativity & Expression</div>
+    <div class="about-point"><span>✦</span> Growing Together</div>
+   </div>
+   <a href="#contact" class="btn btn-green">Enquire About the Centre ↗</a>
+  </div>
+ </div>
+</section>
+
+<!-- VALUES -->
+<section class="values">
+ <div class="container">
+  <div class="section-heading center">
+   <span class="eyebrow">THE EARLY LEARNING JOURNEY</span>
+   <h2 class="section-title">Little moments make a big difference.</h2>
+   <p class="section-copy">Children learn in many different ways. Everyday opportunities to explore, create, communicate and connect can help make childhood meaningful.</p>
+  </div>
+  <div class="values-grid">
+   <article class="value-card">
+    <div class="value-icon">🧩</div>
+    <h3>Curiosity</h3>
+    <p>Encouraging children to ask questions, explore ideas and discover the world around them.</p>
+   </article>
+   <article class="value-card">
+    <div class="value-icon">🎨</div>
+    <h3>Creativity</h3>
+    <p>Making room for imagination, artistic expression, storytelling and creative play.</p>
+   </article>
+   <article class="value-card">
+    <div class="value-icon">🤝</div>
+    <h3>Connection</h3>
+    <p>Building friendships, communication and a sense of belonging through everyday experiences.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<!-- LEARNING EXPERIENCES -->
+<section id="learning">
+ <div class="container">
+  <div class="section-heading">
+   <span class="eyebrow">LEARNING THROUGH EXPERIENCE</span>
+   <h2 class="section-title">Every day is an opportunity to discover.</h2>
+   <p class="section-copy">Play and exploration can open the door to new skills, friendships and experiences. Here are some important areas of early childhood learning.</p>
+  </div>
+  <div class="learning-grid">
+   <article class="learning-card">
+    <div class="learning-image"><img src="https://images.unsplash.com/photo-1564429238817-393bd4286b2d?auto=format&fit=crop&w=900&q=85" alt="Children exploring creative activities"></div>
+    <div class="learning-content">
+     <span class="number">01 · CREATIVITY</span>
+     <h3>Art & Imagination</h3>
+     <p>Creative activities offer opportunities to express ideas, experiment with materials and let imagination grow.</p>
+    </div>
+   </article>
+   <article class="learning-card">
+    <div class="learning-image"><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=85" alt="Child exploring the outdoors"></div>
+    <div class="learning-content">
+     <span class="number">02 · EXPLORATION</span>
+     <h3>Outdoor Discovery</h3>
+     <p>Outdoor experiences can encourage movement, observation, curiosity and an appreciation of nature.</p>
+    </div>
+   </article>
+   <article class="learning-card">
+    <div class="learning-image"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85" alt="Children learning together"></div>
+    <div class="learning-content">
+     <span class="number">03 · LEARNING</span>
+     <h3>Early Learning</h3>
+     <p>Everyday activities can help children explore language, problem-solving, numbers and new ideas.</p>
+    </div>
+   </article>
+   <article class="learning-card">
+    <div class="learning-image"><img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?auto=format&fit=crop&w=900&q=85" alt="Children playing together"></div>
+    <div class="learning-content">
+     <span class="number">04 · FRIENDSHIP</span>
+     <h3>Social Connections</h3>
+     <p>Shared play and group experiences create opportunities to communicate, cooperate and build friendships.</p>
+    </div>
+   </article>
+   <article class="learning-card">
+    <div class="learning-image"><img src="https://images.unsplash.com/photo-1472162314594-eca3c3d90c7b?auto=format&fit=crop&w=900&q=85" alt="Child enjoying play"></div>
+    <div class="learning-content">
+     <span class="number">05 · PLAY</span>
+     <h3>Learning by Playing</h3>
+     <p>Play gives children space to experiment, imagine, make choices and learn through experience.</p>
+    </div>
+   </article>
+   <article class="learning-card">
+    <div class="learning-image"><img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=900&q=85" alt="Family and childhood moments"></div>
+    <div class="learning-content">
+     <span class="number">06 · DEVELOPMENT</span>
+     <h3>Growing Confidence</h3>
+     <p>New experiences and everyday achievements can help children develop confidence and independence.</p>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<!-- FEATURE -->
+<section class="feature">
+ <div class="feature-grid">
+  <div class="feature-photo"></div>
+  <div class="feature-content">
+   <span class="eyebrow">THE POWER OF PLAY</span>
+   <h2>Because childhood should be full of wonder.</h2>
+   <p>Children are natural explorers. A simple activity can become a new adventure, a question can lead to discovery and a game can become a valuable learning experience.</p>
+   <p>Play provides opportunities to develop imagination, communication, problem-solving and relationships.</p>
+   <div class="feature-list">
+    <span>Explore new interests and ideas</span>
+    <span>Learn through everyday experiences</span>
+    <span>Build friendships and communication</span>
+    <span>Develop confidence and independence</span>
+   </div>
+   <a href="#contact" class="btn btn-yellow">Learn More About the Centre ↗</a>
+  </div>
+ </div>
+</section>
+
+<!-- DEVELOPMENT AREAS -->
+<section>
+ <div class="container">
+  <div class="section-heading center">
+   <span class="eyebrow">GROWING IN EVERY WAY</span>
+   <h2 class="section-title">Supporting the whole child.</h2>
+   <p class="section-copy">Early childhood experiences can support many connected areas of development.</p>
+  </div>
+  <div class="growing-grid">
+   <div class="growing-card">
+    <h3>🧠 Thinking</h3>
+    <p>Exploring ideas, asking questions and developing problem-solving skills.</p>
+   </div>
+   <div class="growing-card">
+    <h3>💬 Communication</h3>
+    <p>Expressing thoughts, listening, sharing stories and learning new words.</p>
+   </div>
+   <div class="growing-card">
+    <h3>❤️ Relationships</h3>
+    <p>Developing friendships, empathy, cooperation and a sense of belonging.</p>
+   </div>
+   <div class="growing-card">
+    <h3>🏃 Movement</h3>
+    <p>Exploring physical activity, coordination and active play.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ENVIRONMENT -->
+<section class="environment" id="environment">
+ <div class="container environment-grid">
+  <img class="environment-photo" src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=1100&q=85" alt="Outdoor environment for childhood exploration">
+  <div class="environment-text">
+   <span class="eyebrow">A PLACE TO EXPLORE</span>
+   <h2 class="section-title">A childhood filled with possibilities.</h2>
+   <p>A positive early learning experience is about more than a room or an activity. It is about the opportunities children have to explore, express themselves and build meaningful connections.</p>
+   <p>Families can contact Busy Bees at Cranbourne to learn more about the centre's learning spaces, daily routines, educational approach and available facilities.</p>
+   <div class="environment-list">
+    <div><span>✦</span> Learning and discovery</div>
+    <div><span>✦</span> Creative activities</div>
+    <div><span>✦</span> Social experiences</div>
+    <div><span>✦</span> Everyday exploration</div>
+   </div>
+   <a href="#contact" class="btn btn-green">Ask About the Centre ↗</a>
+  </div>
+ </div>
+</section>
+
+<!-- GALLERY -->
+<section>
+ <div class="container">
+  <div class="section-heading center">
+   <span class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</span>
+   <h2 class="section-title">A glimpse into childhood.</h2>
+   <p class="section-copy">A collection of illustrative photographs celebrating play, learning, creativity and childhood discovery.</p>
+  </div>
+  <div class="gallery-grid">
+   <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1000&q=85" alt="Childhood outdoor play">
+   <img src="https://images.unsplash.com/photo-1564429238817-393bd4286b2d?auto=format&fit=crop&w=800&q=85" alt="Creative activity">
+   <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=85" alt="Learning activity">
+   <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=800&q=85" alt="Childhood moment">
+   <img src="https://images.unsplash.com/photo-1472162314594-eca3c3d90c7b?auto=format&fit=crop&w=800&q=85" alt="Children enjoying activities">
+  </div>
+ </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote">
+ <div class="container">
+  <blockquote>“Every child is a different kind of flower, and all together make this world a beautiful garden.”</blockquote>
+  <p>Celebrating every little journey.</p>
+ </div>
+</section>
+
+<!-- FOR FAMILIES -->
+<section id="parents">
+ <div class="container parents-grid">
+  <img class="parents-photo" src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1100&q=85" alt="Family and early childhood">
+  <div class="parents-text">
+   <span class="eyebrow">FOR PARENTS & FAMILIES</span>
+   <h2 class="section-title">Choosing an early learning centre is an important decision.</h2>
+   <p>Every family has different questions when exploring childcare. We encourage parents and guardians to connect with the centre and find out whether it is the right fit for their child and family.</p>
+   <div class="parents-list">
+    <div><span>✦</span> Ask about enrolment and availability</div>
+    <div><span>✦</span> Find out about daily routines</div>
+    <div><span>✦</span> Learn about the educational approach</div>
+    <div><span>✦</span> Ask about meals, facilities and centre policies</div>
+    <div><span>✦</span> Arrange a visit or centre tour</div>
+   </div>
+   <a href="#contact" class="btn btn-green">Contact Busy Bees ↗</a>
+  </div>
+ </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+ <div class="container">
+  <div class="section-heading center">
+   <span class="eyebrow">FREQUENTLY ASKED QUESTIONS</span>
+   <h2 class="section-title">Questions parents often ask.</h2>
+   <p class="section-copy">For the latest centre-specific information, please contact Busy Bees at Cranbourne directly.</p>
+  </div>
+  <div class="faq-list">
+   <details class="faq-item">
+    <summary>Where is Busy Bees at Cranbourne located?</summary>
+    <p>The centre is located at Cranbourne Home shopping complex, 1280 Thompsons Road, Cranbourne VIC 3977, Australia.</p>
+   </details>
+   <details class="faq-item">
+    <summary>How can I enquire about enrolment?</summary>
+    <p>Contact the centre directly to ask about current vacancies, enrolment requirements, fees and the application process.</p>
+   </details>
+   <details class="faq-item">
+    <summary>Can parents arrange a centre visit?</summary>
+    <p>Contact the centre to ask about arranging a visit or tour and to confirm available appointment times.</p>
+   </details>
+   <details class="faq-item">
+    <summary>What age groups does the centre accommodate?</summary>
+    <p>Please contact the centre directly to confirm the age groups currently catered for and the availability of places.</p>
+   </details>
+   <details class="faq-item">
+    <summary>What should parents ask before enrolling?</summary>
+    <p>Families may wish to ask about fees, daily routines, meals, learning programs, staffing, centre policies and available facilities.</p>
+   </details>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+ <div class="container">
+  <div class="section-heading">
+   <span class="eyebrow">FIND YOUR LOCAL CENTRE</span>
+   <h2 class="section-title">Let's take the next little step.</h2>
+   <p class="section-copy">Want to learn more about Busy Bees at Cranbourne? Contact the centre or find its location below.</p>
+  </div>
+  <div class="contact-grid">
+   <div class="contact-card">
+    <h3>Busy Bees at Cranbourne</h3>
+    <div class="contact-item">
+     <strong>Centre Address</strong>
+     Cranbourne Home shopping complex,<br>
+     1280 Thompsons Rd,<br>
+     Cranbourne VIC 3977, Australia
+    </div>
+    <div class="contact-item">
+     <strong>Location</strong>
+     Cranbourne, Victoria
+    </div>
+    <div class="contact-item">
+     <strong>Enquiries</strong>
+     Please use the official Busy Bees centre contact channel for phone, email and enrolment enquiries.
+    </div>
+    <a href="https://www.google.com/maps/place/Busy+Bees+at+Cranbourne/@-38.0844096,145.2790975,171m/" target="_blank" class="btn btn-green" style="margin-top:22px">Get Directions ↗</a>
+    <p class="contact-note">Please confirm opening hours, availability and contact details directly with the centre.</p>
+   </div>
+   <iframe class="map" src="https://www.google.com/maps?q=Cranbourne%20Home%20shopping%20complex,%201280%20Thompsons%20Rd,%20Cranbourne%20VIC%203977,%20Australia&output=embed" loading="lazy" title="Busy Bees at Cranbourne location"></iframe>
+  </div>
+ </div>
+</section>
+
+<!-- TECHNIZEN PROMOTION -->
+<section class="tech-promo">
+ <div class="container">
+  <div class="tech-box">
+   <div class="tech-small">LOVE THIS WEBSITE?</div>
+   <h2>We Can Build A Similar Or Even Better Website For You.</h2>
+   <h3>Give Your Business A Professional Online Presence.</h3>
+   <p>Get a modern, mobile-friendly website with your own custom domain like <strong>yourbusiness.com.au</strong>. Showcase your services, build your brand and help customers find you online.</p>
+   <div class="price">Single page site starting A$299</div>
+   <div class="renewal">for the first year · Renewal 60% OFF</div>
+   <div class="benefit-tags">
+    <span>✓ Own Custom Domain</span>
+    <span>✓ Brand Protection</span>
+    <span>✓ 24×7 Availability</span>
+    <span>✓ More Enquiries</span>
+    <span>✓ Mobile Friendly</span>
+    <span>✓ Better Online Visibility</span>
+    <span>✓ Booking & Enquiry Management</span>
+    <span>✓ Professional Credibility</span>
+   </div>
+   <div class="tech-buttons">
+    <a href="https://wa.me/61342361236" target="_blank" class="tech-btn">BUILD MY WEBSITE</a>
+    <a href="https://technizen.com.au/pay299" target="_blank" class="tech-btn orange">Get this template</a>
+    <a href="https://technizen.com.au/promo" target="_blank" class="tech-btn outline">Browse other templates</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <h3>Busy Bees at Cranbourne</h3>
+    <p>A sample website concept for an early learning and childcare centre in Cranbourne, Victoria.</p>
+   </div>
+   <div class="footer-links">
+    <h3>Explore</h3>
+    <a href="#about">About</a>
+    <a href="#learning">Learning</a>
+    <a href="#environment">Our Environment</a>
+    <a href="#parents">For Families</a>
+    <a href="#contact">Contact</a>
+   </div>
+   <div>
+    <h3>Location</h3>
+    <p>Cranbourne Home shopping complex,<br>1280 Thompsons Rd,<br>Cranbourne VIC 3977</p>
+   </div>
+  </div>
+  <div class="footer-bottom" id="7lbpme">
+   This sample website was developed by
+   <a href="https://technizen.in/">Technizen Solutions</a>.
+   <br><br>
+   Want a website like this for your business?
+   Contact Technizen Solutions.
+   <br><br>
+   © 2026 Technizen Solutions · Sample Website Concept
+  </div>
+ </div>
+</footer>
+
+<!-- TECHNIZEN WHATSAPP -->
+<a href="https://wa.me/61342361236" target="_blank" class="whatsapp" aria-label="Contact Technizen Solutions on WhatsApp">☎</a>
+
+<script>
+function closePopup(){
+ document.getElementById("techPopup").style.display="none";
+}
+document.getElementById("techPopup").addEventListener("click",function(e){
+ if(e.target===this){closePopup();}
+});
+function toggleMenu(){
+ document.getElementById("navLinks").classList.toggle("show");
+}
+document.querySelectorAll(".nav-links a").forEach(function(link){
+ link.addEventListener("click",function(){
+  document.getElementById("navLinks").classList.remove("show");
+ });
+});
+</script>
+
+</body>
+</html>
